@@ -1,0 +1,176 @@
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Geist", sans-serif;
+}
+
+body {
+  font-family: "Geist", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+.main-container-div {
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.header-div {
+  background-color: #007bff;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.header-div h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+
+.header-div p {
+  margin-top: 5px;
+  font-style: italic;
+}
+
+.nav-div {
+  background-color: #0056b3;
+  padding: 10px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-link-div a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 15px;
+  margin: 0 5px;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.nav-link-div a:hover {
+  background-color: #003c80;
+}
+
+.hero-banner-div {
+  background: url("https://placehold.co/1000x300/36454F/ffffff?text=Your+Adventure+Starts+Here")
+    no-repeat center center/cover;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.hero-text-div {
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.4);
+  border-radius: 10px;
+}
+
+.hero-text-div h2 {
+  margin: 0 0 10px 0;
+  font-size: 2em;
+}
+
+.content-section-div {
+  padding: 20px;
+}
+
+.section-title h2 {
+  text-align: center;
+  color: #007bff;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.destination-cards-div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.destination-card-div {
+  width: calc(33% - 20px);
+  min-width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.destination-card-div:hover {
+  transform: translateY(-5px);
+}
+
+.card-image-div {
+  height: 150px;
+
+  background-size: cover;
+  background-position: center;
+}
+
+.card-image-div.paris {
+  background-image: url("https://placehold.co/800x600/FFD700/000?text=Paris");
+}
+.card-image-div.tokyo {
+  background-image: url("https://placehold.co/800x600/FF6347/000?text=Tokyo");
+}
+.card-image-div.bali {
+  background-image: url("https://placehold.co/800x600/3CB371/000?text=Bali");
+}
+
+.card-info-div {
+  padding: 15px;
+}
+
+.card-info-div h3 {
+  margin-top: 0;
+  color: #007bff;
+}
+
+.card-info-div button {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.footer-div {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  font-size: 0.9em;
+}
+
+@media (max-width: 768px) {
+  .destination-card-div {
+    width: 100%;
+  }
+
+  .header-div h1 {
+    font-size: 2em;
+  }
+}
